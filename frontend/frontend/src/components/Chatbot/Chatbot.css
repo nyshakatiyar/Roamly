@@ -1,0 +1,163 @@
+.chatbot-container {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  /* width and height are now set by inline style in the component */
+  min-width: 280px; /* Minimum dimensions */
+  min-height: 350px;
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden; /* Keep overflow hidden on the main container */
+  z-index: 1000;
+}
+
+.chatbot-header {
+  background-color: var(--background);
+  padding: 0.8rem 1rem;
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-shrink: 0; /* Prevent header from shrinking */
+}
+
+.chatbot-header h3 {
+  margin: 0;
+  font-size: 1.1rem;
+  color: var(--text-primary);
+}
+
+.close-button {
+  background: none;
+  border: none;
+  color: var(--text-secondary);
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+
+/* --- Critical Fix for Message Area --- */
+.chatbot-messages {
+  flex-grow: 1; /* Allow this area to take up available space */
+  padding: 1rem;
+  overflow-y: auto; /* Enable vertical scrolling */
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  /* Ensure background allows text visibility */
+  background-color: var(--surface);
+}
+/* --- End Critical Fix --- */
+
+.message {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.5rem;
+  max-width: 85%;
+}
+
+.chat-icon {
+  font-size: 1.5rem;
+  padding-top: 2px;
+}
+
+.message-text {
+  background-color: var(--background);
+  padding: 0.6rem 1rem;
+  border-radius: 10px;
+  color: var(--text-primary); /* Ensure text is visible */
+  word-wrap: break-word;
+}
+
+.message.user {
+  align-self: flex-end;
+  flex-direction: row-reverse;
+}
+
+.message.user .message-text {
+  background-color: var(--primary);
+  color: var(--background);
+}
+
+.typing-indicator .message-text {
+  color: var(--text-secondary);
+}
+
+.chatbot-input {
+  display: flex;
+  padding: 1rem;
+  border-top: 1px solid var(--border);
+  background-color: var(--background);
+  flex-shrink: 0; /* Prevent input area from shrinking */
+}
+
+.chatbot-input input {
+  flex-grow: 1;
+  padding: 0.7rem;
+  border: 1px solid var(--border);
+  border-radius: 5px;
+  background-color: var(--surface);
+  color: var(--text-primary);
+  outline: none;
+  margin-right: 0.5rem;
+}
+.chatbot-input input:disabled {
+    background-color: #444;
+}
+
+.chatbot-input button {
+  padding: 0.7rem 1rem;
+  background-color: var(--primary);
+  color: var(--background);
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: 600;
+}
+.chatbot-input button:disabled {
+    background-color: #888;
+    cursor: not-allowed;
+}
+
+/* --- Styles for Resize Handle --- */
+.resize-handle {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 20px;
+  height: 20px;
+  cursor: nwse-resize; /* Diagonal resize cursor */
+  display: flex;
+  justify-content: flex-end;
+  align-items: flex-end;
+  padding: 4px; /* Give some space around the icon */
+  box-sizing: border-box;
+  z-index: 1001; /* Above other chatbot elements */
+}
+
+.resize-handle svg {
+    display: block; /* Remove extra space below SVG */
+}
+
+/* Floating Action Button (Copied for completeness) */
+.fab-chat {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: var(--primary);
+    color: white;
+    border: none;
+    border-radius: 50%;
+    width: 60px;
+    height: 60px;
+    font-size: 1.8rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+    cursor: pointer;
+    z-index: 999;
+}

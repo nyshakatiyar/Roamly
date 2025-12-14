@@ -1,0 +1,173 @@
+.verification-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 4rem 2rem;
+  box-sizing: border-box;
+}
+
+.verification-card {
+  width: 100%;
+  max-width: 600px;
+  background-color: var(--surface);
+  padding: 2.5rem;
+  border-radius: 15px;
+  border: 1px solid var(--border);
+  text-align: center;
+}
+
+.verification-card h2 {
+  font-size: 2rem;
+  margin-top: 0;
+  color: var(--text-primary);
+}
+
+.wallet-address {
+  color: var(--text-secondary);
+  word-wrap: break-word;
+  margin-bottom: 2rem;
+}
+
+.wallet-address span {
+  font-family: monospace;
+  background-color: var(--background);
+  padding: 0.2rem 0.5rem;
+  border-radius: 5px;
+}
+
+.status-box {
+  padding: 1.5rem;
+  border-radius: 8px;
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: 2rem;
+}
+
+.status-box.verified {
+  background-color: #28a74533;
+  color: #28a745;
+  border: 1px solid #28a745;
+}
+
+.status-box.failed {
+  background-color: #dc354533;
+  color: #dc3545;
+  border: 1px solid #dc3545;
+}
+
+.user-details {
+  text-align: left;
+  background-color: var(--background);
+  padding: 1.5rem;
+  border-radius: 8px;
+}
+
+.user-details h3 {
+  margin-top: 0;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 0.5rem;
+}
+
+.user-details p {
+  margin: 0.5rem 0;
+}
+
+.verification-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: var(--background);
+  padding: 2rem;
+}
+
+.verification-card {
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  padding: 2.5rem 3rem;
+  max-width: 700px;
+  width: 100%;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.status-icon {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  margin: 0 auto 1.5rem auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 3rem;
+  color: white;
+  font-weight: bold;
+}
+
+.status-title {
+  font-size: 2.5rem;
+  color: var(--text-primary);
+  margin: 0;
+}
+
+.status-subtitle {
+  color: var(--text-secondary);
+  margin-bottom: 2.5rem;
+}
+
+.user-details {
+  text-align: left;
+  border-top: 1px solid var(--border);
+  padding-top: 2rem;
+}
+
+.user-details h2 {
+  font-size: 2rem;
+  margin-top: 0;
+  color: var(--text-primary);
+}
+
+.user-details p {
+  font-size: 1.1rem;
+  color: var(--text-secondary);
+  margin: 0.5rem 0;
+}
+.user-details p strong {
+    color: var(--text-primary);
+}
+
+.blockchain-details {
+  margin-top: 2.5rem;
+  text-align: left;
+}
+
+.blockchain-details h3 {
+  font-size: 1.2rem;
+  color: var(--text-primary);
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.hash-comparison p {
+  margin: 0.5rem 0;
+  color: var(--text-secondary);
+  word-wrap: break-word; /* Ensure long hashes wrap */
+}
+
+.hash-comparison code {
+  background-color: var(--background);
+  padding: 0.2rem 0.4rem;
+  border-radius: 5px;
+  font-size: 0.9rem;
+}
+
+.hash-comparison.match .match-status {
+    color: #28a745; /* Green */
+    font-weight: bold;
+}
+.hash-comparison.mismatch .match-status {
+    color: #dc3545; /* Red */
+    font-weight: bold;
+}

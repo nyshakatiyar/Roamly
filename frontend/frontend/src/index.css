@@ -1,0 +1,27 @@
+/* --- Light Mode Variables (Default) --- */
+:root {
+  --background: #ffffff;
+  --surface: #f8f9fa;
+  --primary: #c57d3c;
+  --text-primary: #212529;
+  --text-secondary: #6c757d;
+  --border: #dee2e6;
+}
+
+/* --- Dark Mode Variables --- */
+body.dark-mode {
+  --background: #1c1c1c;
+  --surface: #2a2a2a;
+  --primary: #e89f5e;
+  --text-primary: #f0f0f0;
+  --text-secondary: #a0a0a0;
+  --border: #3a3a3a;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', 'Roboto', sans-serif;
+  background-color: var(--background);
+  color: var(--text-primary);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}

@@ -1,0 +1,73 @@
+/* --- Layout for the Map Page --- */
+.map-view-layout {
+  display: flex;
+  flex-direction: row;
+  gap: 2rem;
+  background-color: var(--surface);
+  padding: 2rem;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+}
+
+.map-wrapper {
+  flex: 3; /* Map takes up the majority of the space */
+}
+
+.sidebar {
+  flex: 1; /* Sidebar takes up the remaining space */
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.sidebar-card {
+  background-color: var(--background);
+  padding: 1.5rem;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+}
+
+.sidebar-card h3 {
+  margin-top: 0;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 0.5rem;
+  margin-bottom: 1rem;
+  color: var(--text-primary);
+}
+
+.sidebar-card p {
+  color: var(--text-secondary);
+  margin: 0;
+}
+
+/* --- Status Banners & SOS Button --- */
+.status-banner {
+  padding: 1rem;
+  border-radius: 5px;
+  font-weight: bold;
+  text-align: center;
+}
+.status-banner.safe { background-color: #28a74533; color: #28a745; }
+.status-banner.breach { background-color: #dc354533; color: #dc3545; }
+
+.sos-button {
+  width: 100%;
+  padding: 1.5rem;
+  font-size: 2rem;
+  font-weight: bold;
+  color: white;
+  background-color: #dc3545;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  box-shadow: 0 4px 15px rgba(220, 53, 69, 0.4);
+  margin-top: auto;
+}
+
+/* --- Leaflet Map Container --- */
+.leaflet-container {
+  border-radius: 10px;
+  height: 750px;
+  width: 100%;
+  z-index: 1;
+}

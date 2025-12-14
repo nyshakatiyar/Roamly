@@ -1,0 +1,66 @@
+.dashboard-page {
+  width: 100%;
+}
+.dashboard-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 3rem 2rem;
+}
+.welcome-header { text-align: center; margin-bottom: 2rem; }
+.welcome-header h1 { font-size: 3rem; font-weight: 600; margin: 0; color: var(--text-primary); }
+.user-info { display: flex; gap: 1.5rem; margin-top: 1rem; }
+.user-info span { background-color: var(--surface); padding: 0.5rem 1rem; border-radius: 20px; font-size: 0.9rem; color: var(--text-secondary); }
+.search-section { display: flex; width: 100%; max-width: 600px; background-color: var(--surface); border-radius: 50px; padding: 0.5rem; margin-bottom: 3rem; }
+.search-section input { flex-grow: 1; background: none; border: none; outline: none; color: var(--text-primary); font-size: 1rem; padding: 0 1.5rem; }
+.search-section button { background-color: var(--primary); color: var(--background); border: none; border-radius: 50px; padding: 0.8rem 2rem; font-size: 1rem; font-weight: 600; cursor: pointer; }
+.map-integration-container {
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+.map-view-layout {
+  display: flex;
+  flex-direction: row;
+  gap: 2rem;
+  background-color: var(--surface);
+  padding: 2rem;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+}
+.map-wrapper {
+  flex: 3;
+}
+.sidebar {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+.sidebar-card {
+  background-color: var(--background);
+  padding: 1.5rem;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+}
+.sidebar-card h3 { margin-top: 0; border-bottom: 1px solid var(--border); padding-bottom: 0.5rem; margin-bottom: 1rem; color: var(--text-primary); }
+.sidebar-card p { color: var(--text-secondary); margin: 0; }
+.status-banner { padding: 1rem; border-radius: 5px; font-weight: bold; text-align: center; transition: background-color 0.3s ease; }
+.status-banner.safe { background-color: #28a74533; color: #28a745; }
+.status-banner.breach { background-color: #dc354533; color: #dc3545; }
+.sos-button { width: 100%; padding: 1.5rem; font-size: 2rem; font-weight: bold; color: white; background-color: #dc3545; border: none; border-radius: 50px; cursor: pointer; box-shadow: 0 4px 15px rgba(220, 53, 69, 0.4); margin-top: auto; }
+.loading-screen { display: flex; justify-content: center; align-items: center; height: 100vh; font-size: 1.5rem; }
+
+/* ✅ THIS IS THE CRITICAL FIX FOR THE MAP SIZE */
+.leaflet-container {
+  border-radius: 10px;
+  height: 750px; /* A large, fixed height */
+  width: 100%;
+  z-index: 1;
+}
+.error-message {
+  color: #dc3545; /* Red color for errors */
+  text-align: center;
+  margin-top: -1.5rem; /* Position it below the search bar */
+  margin-bottom: 1.5rem;
+}

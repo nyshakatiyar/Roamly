@@ -1,0 +1,51 @@
+.content-page-container {
+  padding: 3rem;
+  text-align: center;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+.content-page-container h2 {
+  font-size: 2.5rem;
+  font-weight: 600;
+}
+.subtitle {
+  color: var(--text-secondary);
+  margin-bottom: 3rem;
+}
+.content-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 2rem;
+}
+.content-card {
+  background-color: var(--surface);
+  border-radius: 15px;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  text-align: left;
+}
+.content-card img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+}
+.card-content {
+  padding: 1.5rem;
+}
+.card-content h3 {
+  margin-top: 0;
+  font-size: 1.5rem;
+}
+.card-content p {
+  color: var(--text-secondary);
+}
+.card-content button {
+  width: 100%;
+  padding: 0.8rem;
+  background: none;
+  border: 1px solid var(--border);
+  color: var(--text-primary);
+  border-radius: 8px;
+  margin-top: 1rem;
+  cursor: pointer;
+}
